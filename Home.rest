@@ -1,5 +1,4 @@
 
-Bishop Clark edited this page on 11 Nov 2018 · 2 revisions
 # ### ### Compilation
 CMake is the preferred method for compiling n2n.
 Linux Generate makefiles with CMake:
